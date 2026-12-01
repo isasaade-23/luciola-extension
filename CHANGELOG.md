@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.0 — 2026-12-01
+
+- Blur works on any page, not only on the sites tested before.
+- "Always blur on <site>" in the popup: blurs on every visit and as new
+  comments load. The browser asks for access to that site only
+  (optional host permission); unchecking removes the permission. The site
+  list is kept in `chrome.storage.local`, on this device only.
+- General on/off switch in the popup.
+- "Hide" after "show" re-blurs a revealed comment.
+- Privacy policy (EN/PT) updated for the per-site mode and the stored list.
+
 ## 1.1.0 — 2026-10-19
 
 - YouTube live chat mode (`content_ytchat.js`): works on live chats and chat
