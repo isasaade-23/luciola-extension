@@ -160,14 +160,22 @@
     }).observe(document.body, { childList: true, subtree: true });
   }
 
-  chrome.storage.sync.get(["ytEnabled", "ytLevel"], (st) => {
-    if (typeof st.ytEnabled === "boolean") settings.enabled = st.ytEnabled;
+  // Blurs only when both the chat switch and the extension's on/off switch are on.
+  const on = { yt: true, master: true };
+  const sync = () => { settings.enabled = on.yt && on.master; };
+
+  chrome.storage.sync.get(["ytEnabled", "ytLevel", "enabled"], (st) => {
+    if (typeof st.ytEnabled === "boolean") on.yt = st.ytEnabled;
+    if (typeof st.enabled === "boolean") on.master = st.enabled;
+    sync();
     if (st.ytLevel in LEVELS) settings.level = st.ytLevel;
     start();
   });
 
   chrome.storage.onChanged.addListener((changes) => {
-    if (changes.ytEnabled) settings.enabled = changes.ytEnabled.newValue;
+    if (changes.ytEnabled) on.yt = changes.ytEnabled.newValue !== false;
+    if (changes.enabled) on.master = changes.enabled.newValue !== false;
+    sync();
     if (changes.ytLevel && changes.ytLevel.newValue in LEVELS) settings.level = changes.ytLevel.newValue;
     for (const el of seen) apply(el);
     if (settings.enabled) scan(document.body);

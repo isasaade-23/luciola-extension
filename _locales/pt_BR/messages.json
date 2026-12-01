@@ -1,11 +1,11 @@
 {
   "ext_name": { "message": "Luciola: triagem de discurso de ódio" },
-  "ext_desc": { "message": "Destaca provável discurso de ódio na página que você escolher analisar. Roda inteiro no seu aparelho: sem servidor, nenhum dado sai do navegador. Ferramenta de pesquisa que apoia o julgamento humano, nunca bloqueia nem remove nada." },
+  "ext_desc": { "message": "Embaça provável discurso de ódio nas páginas que você analisar, ou sempre nos sites que você escolher. Roda inteiro no seu aparelho: sem servidor, nenhum dado sai do navegador. Ferramenta de pesquisa que apoia o julgamento humano, nunca bloqueia nem remove nada." },
   "scan": { "message": "Analisar esta página" },
   "scanning": { "message": "Analisando..." },
   "threshold": { "message": "Limiar" },
   "stats_scanned": { "message": "Blocos analisados:" },
-  "stats_flagged": { "message": "sinalizados:" },
+  "stats_flagged": { "message": "embaçados:" },
   "cannot_scan": { "message": "Esta página não pode ser analisada (páginas do navegador são protegidas)." },
   "disclaimer": { "message": "As probabilidades são uma representação do modelo, não um veredito humano. O estudo por trás da ferramenta mede sobre-sinalização de alguns termos de identidade. Ela apoia a revisão, não a substitui." },
   "learn_more": { "message": "Saiba mais" },
@@ -18,5 +18,13 @@
   "yt_level_balanced": { "message": "Equilibrada" },
   "yt_level_sensitive": { "message": "Sensível" },
   "yt_level_hint": { "message": "Conservadora embaça só quando o modelo tem mais certeza e deixa passar mais crítica política." },
-  "yt_limits": { "message": "Detecta parte do discurso de ódio em português. Pode errar nos dois sentidos. Não substitui a moderação do canal. Nada sai do navegador: as mensagens não são enviadas nem guardadas." }
+  "yt_limits": { "message": "Detecta parte do discurso de ódio em português. Pode errar nos dois sentidos. Não substitui a moderação do canal. Nada sai do navegador: as mensagens não são enviadas nem guardadas." },
+  "blur_show": { "message": "Luciola $1 · mostrar" },
+  "blur_title": { "message": "Provável discurso de ódio. A nota é uma representação do modelo, não um veredito humano." },
+  "site_auto": { "message": "Embaçar sempre em" },
+  "site_hint": { "message": "Embaça a cada visita e à medida que novos comentários carregam. O navegador pede acesso só a este site." },
+  "site_unavailable": { "message": "Indisponível nesta página" },
+  "power_on": { "message": "Ligada" },
+  "power_off": { "message": "Desligada" },
+  "blur_hide": { "message": "$1 · ocultar" }
 }

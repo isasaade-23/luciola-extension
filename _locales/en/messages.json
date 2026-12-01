@@ -1,11 +1,11 @@
 {
   "ext_name": { "message": "Luciola: hate speech triage" },
-  "ext_desc": { "message": "Highlights probable hate speech on the page you choose to scan. Runs fully on your device: no server, no data leaves the browser. A research tool that supports human judgment, it never blocks or removes anything." },
+  "ext_desc": { "message": "Blurs probable hate speech on the pages you scan, or always on the sites you choose. Runs fully on your device: no server, no data leaves the browser. A research tool that supports human judgment, it never blocks or removes anything." },
   "scan": { "message": "Scan this page" },
   "scanning": { "message": "Scanning..." },
   "threshold": { "message": "Threshold" },
   "stats_scanned": { "message": "Blocks scanned:" },
-  "stats_flagged": { "message": "flagged:" },
+  "stats_flagged": { "message": "blurred:" },
   "cannot_scan": { "message": "This page cannot be scanned (browser pages are protected)." },
   "disclaimer": { "message": "Probabilities are a model representation, not a human verdict. The study behind this tool measures over-flagging of some identity terms. It supports review, it does not replace it." },
   "learn_more": { "message": "Learn more" },
@@ -18,5 +18,13 @@
   "yt_level_balanced": { "message": "Balanced" },
   "yt_level_sensitive": { "message": "Sensitive" },
   "yt_level_hint": { "message": "Conservative blurs only when the model is more certain and lets more political criticism through." },
-  "yt_limits": { "message": "Detects part of the hate speech in Portuguese. It can be wrong both ways. It does not replace channel moderation. Nothing leaves the browser: messages are neither sent nor stored." }
+  "yt_limits": { "message": "Detects part of the hate speech in Portuguese. It can be wrong both ways. It does not replace channel moderation. Nothing leaves the browser: messages are neither sent nor stored." },
+  "blur_show": { "message": "Luciola $1 · show" },
+  "blur_title": { "message": "Probable hate speech. The score is a model representation, not a human verdict." },
+  "site_auto": { "message": "Always blur on" },
+  "site_hint": { "message": "Blurs on every visit and as new comments load. The browser asks for access to this site only." },
+  "site_unavailable": { "message": "Not available on this page" },
+  "power_on": { "message": "On" },
+  "power_off": { "message": "Off" },
+  "blur_hide": { "message": "$1 · hide" }
 }

@@ -8,6 +8,15 @@
   header { display: flex; align-items: center; gap: 8px; padding: 12px 14px 8px; }
   header img { width: 22px; height: 22px; }
   header b { font-size: 16px; letter-spacing: .5px; color: #1F3050; }
+  .power { display: flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700;
+           color: #1F3050; cursor: pointer; }
+  .power input { appearance: none; width: 30px; height: 17px; border-radius: 999px; margin: 0;
+                 background: #B8B0A6; position: relative; cursor: pointer; transition: background .15s; }
+  .power input::after { content: ""; position: absolute; top: 2px; left: 2px; width: 13px; height: 13px;
+                        border-radius: 50%; background: #fff; transition: left .15s; }
+  .power input:checked { background: #EE6C4D; }
+  .power input:checked::after { left: 15px; }
+  main.off { opacity: .45; pointer-events: none; }
   header small { margin-left: auto; font-size: 10px; font-weight: 700;
                  color: #fff; background: #EE6C4D; border-radius: 999px; padding: 2px 7px; }
   main { padding: 4px 14px 12px; }
@@ -22,6 +31,11 @@
   #stats b { color: #B93A20; }
   .note { font-size: 11px; color: #5D6673; line-height: 1.5; margin: 10px 0 0; }
   .note a { color: #3D5A80; font-weight: 700; }
+  #site { margin: 10px 0 0; }
+  #site label { display: flex; align-items: center; gap: 6px; font-size: 12px; cursor: pointer; }
+  #site input { accent-color: #EE6C4D; margin: 0; }
+  #site label b { color: #1F3050; }
+  #site .note { margin: 4px 0 0; }
   #yt { border-top: 1px solid #E2D9D0; margin: 12px 0 0; padding: 10px 0 0; }
   #yt h2 { font-size: 12px; margin: 0 0 6px; color: #1F3050; letter-spacing: .3px; }
   #yt label { display: flex; align-items: center; gap: 6px; font-size: 12px; margin: 4px 0; cursor: pointer; }
@@ -36,6 +50,7 @@
   <img src="../icons/icon48.png" alt="">
   <b>Luciola</b>
   <small>BETA 1.1</small>
+  <label class="power"><input id="power" type="checkbox"><span id="power_label"></span></label>
 </header>
 <main>
   <button id="scan"></button>
@@ -45,6 +60,10 @@
     <span id="thval"></span>
   </div>
   <div id="stats"></div>
+  <section id="site">
+    <label><input id="siteAuto" type="checkbox"> <span id="site_auto"></span></label>
+    <p class="note" id="site_hint"></p>
+  </section>
   <p class="note" id="note"></p>
   <section id="yt">
     <h2 id="yt_section"></h2>
